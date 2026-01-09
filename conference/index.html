@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный проект</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="wrapper header__wrapper">
+                <a class="logo" href="../">
+                    <img class="logo__img" src="../img/19199360.jpg" alt="">
+                </a>
+                <nav class="nav">
+                    <a href="/conference/">Конференция</a>
+                    <a href="/gallery/">Галлерея</a>
+                    <a href="/test-pages/">Тест</a>
+                </nav>
+            </div>
+        </header>
+        <div class="main">
+            <div class="wrapper">
+                <h2 class="h2-title">Приглашаем на Научную конференцию 2026 в Университете Дубна!</h2>
+                <p class="text">Откройте новые горизонты науки в легендарном научном центре!</p>
+                <p class="text"><strong>Дата:</strong> 15–17 марта 2026 г.</p>
+                <p class="text"><strong>Место:</strong> Университет "Дубна"</p>
+                <p class="text"><strong>Формат:</strong> Оффлайн + онлайн-трансляция</p>
+                <p class="text"><strong>Стоимость:</strong> Бесплатно </p>
+
+                <hr>
+                <ul class="list"> &#128218; Секции:
+                    <li class="list__item">&#128213; Математика</li>
+                    <li class="list__item">&#128215; Физика</li>
+                    <li class="list__item">&#128217; Информатика</li>
+                </ul>
+
+                <hr>
+                <ul class="list"> &#11088; Что вас ждет:
+                    <li class="list__item">&#9745; Доклады ведущих ученых Университета Дубна</li>
+                    <li class="list__item">&#9745; Мастер-классы от экспертов</li>
+                    <li class="list__item">&#9745; Сертификаты участника</li>
+                </ul>
+                
+                <hr>
+                <p class="text"><strong>Есть доклад?</strong> Подайте заявку — лучшие работы войдут в сборник!</p>
+
+                <hr>
+                <h3 class="h3-title">Зарегистрируйся прямо сейчас!</h3>
+                <form class="form" id="conferenceForm" novalidate>
+                    <!-- Имя, Фамилия, Отчество -->
+                    <div class="form__group">
+                        <label class="form__label">ФИО</label>
+                        <div class="form__row">
+                            <div>
+                                <input class="form__input" type="text" id="surname" name="surname" 
+                                    pattern="[А-Яа-яЁё]+" maxlength="50" required 
+                                    placeholder="Фамилия">
+                                <span class="error" data-error="surname"></span>
+                            </div>
+                            <div>
+                                <input class="form__input" type="text" id="firstName" name="firstName" 
+                                    pattern="[А-Яа-яЁё]+" maxlength="50" required 
+                                    placeholder="Имя">
+                                <span class="error" data-error="firstName"></span>
+                            </div>
+                            <div>
+                                <input class="form__input" type="text" id="patronymic" name="patronymic" 
+                                    pattern="[А-Яа-яЁё]+" maxlength="50" required 
+                                    placeholder="Отчество">
+                                <span class="error" data-error="patronymic"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Телефон -->
+                    <div class="form__group">
+                        <label class="form__label" for="phone">Контактный телефон *</label>
+                        <input class="form__input" type="tel" id="phone" name="phone" 
+                            pattern="\+7[0-9]{9}" maxlength="12" required 
+                            placeholder="+7 (999) 999-99-99">
+                        <span class="error" data-error="phone"></span>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form__group">
+                        <label class="form__label" for="email">Адрес электронной почты *</label>
+                        <input class="form__input" type="email" id="email" name="email" required 
+                            placeholder="example@domain.com">
+                        <span class="error" data-error="email"></span>
+                    </div>
+
+                    <!-- Секция конференции -->
+                    <div class="form__group">
+                        <label class="form__label" for="section">Секция конференции *</label>
+                        <select class="form__select" class="form__select" id="section" name="section" required>
+                            <option value="">Выберите секцию</option>
+                            <option value="math">Математика</option>
+                            <option value="physics">Физика</option>
+                            <option value="informatics">Информатика</option>
+                        </select>
+                        <span class="error" data-error="section"></span>
+                    </div>
+
+                    <!-- Дата рождения (необязательная) -->
+                    <div class="form__group">
+                        <label class="form__label" for="birthDate">Дата рождения</label>
+                        <input class="form__input" type="date" id="birthDate" name="birthDate" max="2010-01-01">
+                    </div>
+
+                    <!-- Доклад -->
+                    <div class="form__group">
+                        <label class="form__label">Участвую с докладом?</label>
+                        <div class="radio-group">
+                            <label class="form__label" class="radio-item">
+                                <input class="form__input" type="radio" name="report" value="no" checked>
+                                <span>Нет</span>
+                            </label>
+                            <label class="form__label" class="radio-item">
+                                <input class="form__input" type="radio" name="report" value="yes">
+                                <span>Да</span>
+                            </label>
+                        </div>
+                        <div class="form__group topic-field" id="topicField">
+                            <label class="form__label" for="topic">Тема доклада *</label>
+                            <textarea class="form__textarea" id="topic" name="topic" rows="4" maxlength="500" 
+                                    placeholder="Краткое описание темы доклада..."></textarea>
+                            <span class="error" data-error="topic"></span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        Зарегистрироваться на конференцию
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <div class="wrapper">
+                <nav class="nav">
+                    <a href="/conference/">Конференция</a>
+                    <a href="/gallery/">Галлерея</a>
+                    <a href="/test-pages/">Тест</a>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="../js/conference.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+.form
+    padding: 2rem 4rem
+    max-width: 100%
+    width: 70rem
+    margin: 0 auto
+    &__group 
+        margin-bottom: 2.5rem
+    &__label 
+        display: block
+        margin-bottom: 1rem
+        font-weight: 600
+        color: #333
+        font-size: 1.5rem
+    &__input, 
+    &__select, 
+    &__textarea 
+        width: 100%
+        padding: 1.5rem
+        border: 2px solid $border-color
+        border-radius: 1rem
+        font-size: 1.6rem
+        font-family: inherit
+        transition: $transition
+        &:focus 
+            outline: none
+            border-color: $focus-color
+            box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1)
+    &__row 
+        display: grid
+        grid-template-columns: 1fr 1fr 1fr
+        gap: 1.5rem
+
+// Радио-кнопки
+.radio-group 
+    display: flex
+    gap: 2rem
+    flex-wrap: wrap
+
+.radio-item 
+    display: flex
+    align-items: center
+    gap: 8px
+    cursor: pointer
+    padding: 1rem 1.5rem
+    border: 2px solid $border-color
+    border-radius: 1rem
+    transition: $transition
+    
+    &:hover 
+        border-color: $focus-color
+    
+    input[type="radio"] 
+        width: auto
+
+// Поле темы доклада (скрытое по умолчанию)
+.topic-field 
+    max-height: 0
+    overflow: hidden
+    transition: all 0.4s ease
+    margin-top: 1rem
+    
+    &.show 
+        max-height: 20rem
+
+// Ошибки
+.error 
+    color: $error-color
+    font-size: 1.5rem
+    margin-top: .5rem
+    display: block
+
+// Кнопка отправки
+.submit-btn 
+    width: 100%
+    background: $primary-gradient
+    color: white
+    padding: 1.5rem
+    border: none
+    border-radius: 1rem
+    font-size: 1.8rem
+    font-weight: 600
+    cursor: pointer
+    transition: all 0.2s ease
+    
+    &:hover 
+        transform: translateY(-2px)
+    
+    &:disabled 
+        opacity: 0.6
+        cursor: not-allowed
+        transform: none

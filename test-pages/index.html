@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный проект</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="wrapper header__wrapper">
+                <a class="logo" href="../">
+                    <img class="logo__img" src="../img/19199360.jpg" alt="">
+                </a>
+                <nav class="nav">
+                    <a href="/conference/">Конференция</a>
+                    <a href="/gallery/">Галлерея</a>
+                    <a href="/test-pages/">Тест</a>
+                </nav>
+            </div>
+        </header>
+        <div class="main">
+            <div class="wrapper">
+                <div class="test">
+                    <h2 class="h2-title">Тест по основам веб-программирования</h1>
+                    
+                    <form class="test__form" id="testForm">
+                        <fieldset class="test__fieldset">
+                            <div class="test__questions">
+                                <!-- Вопрос 1 -->
+                                <div class="question">
+                                    <h3 class="question__title">1. Что означает аббревиатура HTML?</h3>
+                                    <label class="question__label">
+                                        <input type="radio" name="q1" value="a" class="question__input"> 
+                                        HyperText Markup Language
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="radio" name="q1" value="b" class="question__input"> 
+                                        HighTech Modern Language
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="radio" name="q1" value="c" class="question__input"> 
+                                        Home Tool Markup Language
+                                    </label>
+                                </div>
+                                <hr>
+                                <!-- Вопрос 2 -->
+                                <div class="question">
+                                    <h3 class="question__title">2. Какой тег используется для создания ссылки?</h3>
+                                    <label class="question__label">
+                                        <input type="radio" name="q2" value="a" class="question__input"> 
+                                        text-link
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="radio" name="q2" value="b" class="question__input"> 
+                                        a
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="radio" name="q2" value="c" class="question__input"> 
+                                        link
+                                    </label>
+                                </div>
+                                <hr>
+                                <!-- Вопрос 3 -->
+                                <div class="question">
+                                    <h3 class="question__title">3. Что делает CSS?</h3>
+                                    <input type="text" name="q3" placeholder="Ваш ответ" class="question__input question__input--text">
+                                </div>
+                                <hr>
+                                <!-- Вопрос 4 -->
+                                <div class="question">
+                                    <h3 class="question__title">4. Выберите все языки для веб-разработки:</h3>
+                                    <label class="question__label">
+                                        <input type="checkbox" name="q4" value="html" class="question__input"> HTML
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="checkbox" name="q4" value="css" class="question__input"> CSS
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="checkbox" name="q4" value="js" class="question__input"> JavaScript
+                                    </label>
+                                    <label class="question__label">
+                                        <input type="checkbox" name="q4" value="python" class="question__input"> Python
+                                    </label>
+                                </div>
+                                <hr>
+                                <!-- Вопрос 5 -->
+                                <div class="question">
+                                    <h3 class="question__title">5. Оцените свой опыт (1-10):</h3>
+                                    <input type="range" name="q5" min="1" max="10" value="5" class="question__input question__input--range">
+                                    <span class="question__range-value" data-range="q5">5</span>
+                                </div>
+                                <hr>
+                                <!-- Вопрос 6 -->
+                                <div class="question">
+                                    <h3 class="question__title">6. Ваши комментарии:</h3>
+                                    <textarea name="q6" placeholder="Введите комментарий..." class="question__input question__input--textarea"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="test__controls">
+                                <button type="button" class="test__btn test__btn--submit" id="submitBtn">Проверить тест</button>
+                            </div>
+                        </fieldset>
+                    </form>
+
+                    <div class="test__results" id="results" style="display: none;">
+                        <h2 class="test__results-title">Результаты теста</h2>
+                        <div class="results__score" id="score"></div>
+                        <div class="results__details" id="details"></div>
+                        <button type="button" class="test__btn test__btn--reset" id="resetBtn">Пройти заново</button>
+                    </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <div class="wrapper">
+                <nav class="nav">
+                    <a href="/conference/">Конференция</a>
+                    <a href="/gallery/">Галлерея</a>
+                    <a href="/test-pages/">Тест</a>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../js/test-pages.js"></script>
+</body>
+</html>

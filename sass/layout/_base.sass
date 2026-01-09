@@ -1,0 +1,39 @@
+*, ::after, ::before
+    margin: 0
+    padding: 0
+    box-sizing: border-box
+
+html
+    font-size: 62.5%
+    scroll-behavior: smooth
+    @include respond(tab-land)
+        font-size: 56.25%
+    @include respond(tab-port)
+        font-size: 50%
+    @include respond(phone)
+        font-size: 40%
+    @include respond(big-screen)
+        font-size: 75%
+
+
+body
+    width: 100%
+    min-width: 100vw
+    min-height: 100vh
+
+.container
+    margin-top: 6rem
+    width: 100vw
+    max-width: 100%
+    min-height: 100vh
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    margin: 0 auto
+    overflow: hidden
+
+.wrapper
+    width: $maxWidth
+    max-width: 100%
+    margin: 0 auto
+    padding: 0 5rem
